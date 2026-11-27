@@ -32,7 +32,7 @@
                 <li>
                   <i class="bi bi-check2-all"></i>
                   <span
-                    >Web Development Building modern, responsive, and functional websites.</span
+                    >Web Development Building modern, responsive, and functional </span
                   >
                 </li>
                 <li>
